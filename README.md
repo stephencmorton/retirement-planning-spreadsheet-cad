@@ -2,7 +2,28 @@
 
 This is a continuation of Steven Brown's "Retirement Planning and Forecasting Spreadsheet for Canadians v2.7"
 
-In 2013, Steven Brown released his [Retirement Planning and Forecasting Spreadsheet for Canadians](https://pabroon.blogspot.com/2015/05/retirement-planning-and-forecasting-20.html) and it was updated until version 2.7 in 2017. It had not been updated since then. I'm putting it online so that I can update it and hopefully get others to contribute to it too.
+In 2013, Steven Brown released his [Retirement Planning and Forecasting Spreadsheet for Canadians](https://pabroon.blogspot.com/2015/05/retirement-planning-and-forecasting-20.html) and it was updated until version 2.7 in 2017.
+
+Since then, development has proceeded along two parallel branches:
+- Brad Forden added support for PSSA, DB Survivor Pension fixes, updated the CPP survivor benefit, and made other improvements. These changes are in the ["brads_changes" branch](https://github.com/stephencmorton/retirement-planning-spreadsheet-cad/tree/brads_changes).
+- Stephen Morton updated the tax rates in 2026 (and updated the spreadsheet to xlsm format). This is the main default branch of this repo.
+
+
+
+## Alternative Software Recommendation
+
+This spreadsheet was created because there was nothing for the average Canadian to do these sorts of calculations themselves. This is no longer true.
+
+> [!IMPORTANT]
+> I strongly recommend using an alternative rather than this spreadsheet. In my view, these options offer Canadians better accuracy and more features:
+>
+> - [Optiml](https://www.optiml.ca/)
+> - [Adviice](https://adviice.ca/)
+> - [MayRetire](https://mayretire.com/)
+
+While the above are not free, there are free trials so if you want to do a one-time budget, print out or save your numbers, then cancel your trial, you may do that. And some/all of them offer different tiers of membership, some of which are quite reasonably priced.
+
+As a result, **I do not plan to update this spreadsheet in the future**.
 
 ## What the spreadsheet does
 - It allows you to plan for you retirement, starting at any time in your life.
@@ -103,7 +124,9 @@ In 2013, Steven Brown released his [Retirement Planning and Forecasting Spreadsh
 - Pension tax credit of between $1000 to $2000 not included.		
 - Tax calculation does not include special provincial tax amounts (ON health premium, NT/NU refundable cost of living)		
 - Tax calculation does not include Federal and YT employment amount for NRTC		
-- Used the Federal clawback schedule to determine clawback for provincial Age Amount (the difference is quite small).		
+- Provincial Age Amount clawback uses the Federal schedule ($45,522 threshold). Official provincial thresholds are lower in several provinces (e.g. Manitoba $27,749, Nova Scotia $30,828, PEI $36,600), so the provincial age credit is overstated: by up to about $3,000 at incomes around $50,000-$60,000 in those provinces.
+- Federal basic personal amount is always $16,129; the high-income reduction (above $177,882) is not modelled (about $231 of tax at $253,414 and above).
+- Manitoba basic personal amount high-income reduction and the Alberta 2% supplemental credit are not modelled.		
 
 ## Security
 
@@ -112,5 +135,7 @@ The spreadsheet uses macros, and you will have to click that you trust the macro
 The macros are simply for tax rate lookups. If you're an Excel guru, you can peek in the file and see them.
 
 I tried prototyping removing the macros but it was essentially impossible. Large ranges of cells would each have repeated and enormously long formulas in them, making the spreadsheet unmaintainable for the future.
+   AI thinks that it may be possible to do. See [`MACROLESS_PLAN.md`](MACROLESS_PLAN.md) for details. As stated above, I do not plan to update this spreadsheet further, so I will not be implementing this.
 
 I am disappointed that a) Excel has no way of identifying macros that simply do mathematical operations and can't possibly cause harm, and b) my experiments in creating a macro-less spreadsheet did not work.
+
