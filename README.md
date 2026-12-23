@@ -2,7 +2,28 @@
 
 This is a continuation of Steven Brown's "Retirement Planning and Forecasting Spreadsheet for Canadians v2.7"
 
-In 2013, Steven Brown released his [Retirement Planning and Forecasting Spreadsheet for Canadians](https://pabroon.blogspot.com/2015/05/retirement-planning-and-forecasting-20.html) and it was updated until version 2.7 in 2017. It had not been updated since then. I'm putting it online so that I can update it and hopefully get others to contribute to it too.
+In 2013, Steven Brown released his [Retirement Planning and Forecasting Spreadsheet for Canadians](https://pabroon.blogspot.com/2015/05/retirement-planning-and-forecasting-20.html) and it was updated until version 2.7 in 2017.
+
+Since then, development has proceeded along two parallel branches:
+- Brad Forden added support for PSSA, DB Survivor Pension fixes, updated the CPP survivor benefit, and made other improvements. These changes are in the ["brads_changes" branch](https://github.com/stephencmorton/retirement-planning-spreadsheet-cad/tree/brads_changes).
+- Stephen Morton updated the tax rates in 2026 (and updated the spreadsheet to xlsm format). This is the main default branch of this repo.
+
+
+
+## Alternative Software Recommendation
+
+This spreadsheet was created because there was nothing for the average Canadian to do these sorts of calculations themselves. This is no longer true.
+
+> [!IMPORTANT]
+> I strongly recommend using an alternative rather than this spreadsheet. In my view, these options offer Canadians better accuracy and more features:
+>
+> - [Optiml](https://www.optiml.ca/)
+> - [Adviice](https://adviice.ca/)
+> - [MayRetire](https://mayretire.com/)
+
+While the above are not free, there are free trials so if you want to do a one-time budget, print out or save your numbers, then cancel your trial, you may do that. And some/all of them offer different tiers of membership, some of which are quite reasonably priced.
+
+As a result, **I do not plan to update this spreadsheet in the future**.
 
 ## What the spreadsheet does
 - It allows you to plan for you retirement, starting at any time in your life.
